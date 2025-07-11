@@ -1,9 +1,8 @@
 @charset "utf-8";
 
 html {
- margin: 0 auto;
+  margin: 0 auto;
 }
-
 
 body {
   background-color: #333333;
@@ -11,239 +10,229 @@ body {
   max-width: 1000px;
 }
 
-
-.ourservice,.identity_box {
-    width: 80%;
-    margin: 0 auto;
-    max-width: 1000px;
+.ourservice,
+.identity_box {
+  width: 80%;
+  margin: 0 auto;
+  max-width: 1000px;
 }
 
 .box1 {
-    flex-direction: column;
-    width: calc((100% - 8%) / 3);
+  flex-direction: column;
+  width: calc((100% - 8%) / 3);
 }
 
 .flexbox {
-    display: flex;
+  display: flex;
 }
-
-
 
 .white {
-    color:#FFFFFF;
+  color: #ffffff;
 }
-
 
 header {
-    position: fixed;
-    top: 0;
-    left: 5;
-    z-index: 2;
-    width: 100%;
-    max-width: 1000px;
+  position: fixed;
+  top: 0;
+  left: 5;
+  z-index: 2;
+  width: 100%;
+  max-width: 1000px;
 }
 
-
-
 .logo {
-    width: 150px;
-    margin: 0;
+  width: 150px;
+  margin: 0;
 }
 
 footer .logo {
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .nav {
-    justify-content: space-between;
-    align-items: center;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .nav ul {
-    width: 695px;
-    justify-content: space-between;
+  width: 695px;
+  justify-content: space-between;
 }
 
-.navItem {
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    font-weight: bold;
-    white-space: nowrap;
+.navitem {
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-weight: bold;
+  white-space: nowrap;
 }
 
 .arrow img {
-    width: 12px;
+  width: 12px;
 }
 
 .arrow {
-    text-align: center;
-    justify-content: space-between;
-    padding: 10px;
-    box-sizing: border-box;
+  text-align: center;
+  justify-content: space-between;
+  padding: 10px;
+  box-sizing: border-box;
 }
-
-
 
 /* 擬似要素でテキストを表示 */
-.navItem a::after {
-    display: block;
-    font-size: 10px;
-    font-weight: lighter;
-    text-align: center;
-    color: #008CD6;
+.navitem a::after {
+  display: block;
+  font-size: 10px;
+  font-weight: lighter;
+  text-align: center;
+  color: #008cd6;
 }
-.Service a::after {
-    content: "Service";
-}
-
-.Identity a::after {
-    content: "Identity";
+.service a::after {
+  content: "Service";
 }
 
-.Works a::after {
-    content: "Works";
+.identity a::after {
+  content: "Identity";
 }
 
-.Businessclient a::after {
-    content: "Business client";
+.works a::after {
+  content: "Works";
 }
 
-.Company a::after {
-    content: "Company";
+.businessclient a::after {
+  content: "Business client";
 }
 
-.Recruit a::after {
-    content: "Recruit";
+.company a::after {
+  content: "Company";
 }
 
-.Contact a::after {
-    content: "Contact";
+.recruit a::after {
+  content: "Recruit";
+}
+
+.contact a::after {
+  content: "Contact";
 }
 
 h2 {
-    font-size: clamp(2.5rem, 1.912rem + 2.94vw, 3.75rem);
-    color: #B4A666;
-    font-weight: bold;
-    text-align: center;
-    line-height: 1.2;
-    position: absolute;
-    top: 40%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 3;
-    white-space: nowrap
+  font-size: clamp(2.5rem, 1.912rem + 2.94vw, 3.75rem);
+  color: #b4a666;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.2;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  white-space: nowrap;
 }
 
 h2 a::after {
-    content: "現場に寄り添い、誠実に。";
-    font-size: 20px;
-    color: #FFFFFF;
-    display: block;
-    margin-top: .5rem;
+  content: "現場に寄り添い、誠実に。";
+  font-size: 20px;
+  color: #ffffff;
+  display: block;
+  margin-top: 0.5rem;
 }
 
 .contents {
-    text-align: center;
-    margin: 0 auto;
+  text-align: center;
+  margin: 0 auto;
 }
-
 
 .en_ttl {
   font-size: clamp(1rem, 0.765rem + 1.18vw, 1.5rem);
-  color: #008CD6;
+  color: #008cd6;
   margin-top: 80px;
   margin-bottom: 20px;
   display: inline-block;
 }
 
 h3 {
-    font-weight: bold;
-    font-size: clamp(1rem, 0.529rem + 2.35vw, 2rem);
-    color: #FFFFFF;
+  font-weight: bold;
+  font-size: clamp(1rem, 0.529rem + 2.35vw, 2rem);
+  color: #ffffff;
 }
 
 .text {
-    padding-top: 60px;
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    text-align: left;
-    line-height: 1.6;
-    margin-bottom: 60px;
+  padding-top: 60px;
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  text-align: left;
+  line-height: 1.6;
+  margin-bottom: 60px;
 }
 
 .ourservice_box .imagebox {
-    width: 100%;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    row-gap: 40px;
+  width: 100%;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 40px;
 }
 
 .ourservice_box .imagebox:nth-child(2) {
-    padding-bottom: 0px;
+  padding-bottom: 0px;
 }
 
 .works {
-    display: block;
-    padding-top: 50px;
+  display: block;
+  padding-top: 50px;
 }
 
 .imagebox ul {
-    margin: 0;
+  margin: 0;
 }
 
 .culm1 {
-    margin-top:60px; 
-    justify-content: space-between;
-    align-items: center;
-    text-align: left;
-    line-height: 2;
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    white-space: nowrap;
+  margin-top: 60px;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  line-height: 2;
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  white-space: nowrap;
 }
 
 .client {
-    padding-bottom: 80px;
+  padding-bottom: 80px;
 }
 
 .culm2 {
-    margin-top: 60px;
-    justify-content: space-between;
-    align-items: center;
-    text-align: left;
-    line-height: 2;
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    white-space: nowrap;
+  margin-top: 60px;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  line-height: 2;
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  white-space: nowrap;
 }
 
 .culm2 img {
-    width: 500px;
+  width: 500px;
 }
 
-
 .identity {
-    position: relative;
+  position: relative;
 }
 
 .identity::before {
-    content: '';
-    position: absolute;
-    width: 100vw;
-    height: 519px;
-    background-image: url(https://placehold.jp/1000x519.png);
-    top: -40px;
-    left: 0;
-    z-index: -1;
-    max-width: 1000px;
-    background-position:center;
+  content: "";
+  position: absolute;
+  width: 100vw;
+  height: 519px;
+  background-image: url(https://placehold.jp/1000x519.png);
+  top: -40px;
+  left: 0;
+  z-index: -1;
+  max-width: 1000px;
+  background-position: center;
 }
 
 .plumbing {
-    margin: 0;
-    width: 100%;
+  margin: 0;
+  width: 100%;
 }
 
 .job_ttl img {
-    width: 100%;
+  width: 100%;
 }
-
 
 /* 擬似要素でテキストを表示 */
 
@@ -267,144 +256,137 @@ h3 {
 */
 
 .job_tts {
-    display: flex;
-    font-size: clamp(0.563rem, 0.474rem + 0.44vw, 0.75rem);
-    text-align: left;
-    color: #FFFFFF;
-    background-color: #B4A666;
-    height: 45px;
-    width: 100%;
-    align-items: center;
-    margin: 0 auto;
+  display: flex;
+  font-size: clamp(0.563rem, 0.474rem + 0.44vw, 0.75rem);
+  text-align: left;
+  color: #ffffff;
+  background-color: #b4a666;
+  height: 45px;
+  width: 100%;
+  align-items: center;
+  margin: 0 auto;
 }
 
 .job_text {
-    padding: 10px;
-    background-color: #FFFFFF;
-    color:#333333;
-    font-size:clamp(0.563rem, 0.474rem + 0.44vw, 0.75rem);
-    text-align: left;
+  padding: 10px;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: clamp(0.563rem, 0.474rem + 0.44vw, 0.75rem);
+  text-align: left;
 }
 
 .hidden {
-    display: none;
+  display: none;
 }
 
-
 .overview {
-    background-image: url(https://placehold.jp/1000x1275.png);
-    padding-bottom: 5%;
-    background-position: center;
-    
+  background-image: url(https://placehold.jp/1000x1275.png);
+  padding-bottom: 5%;
+  background-position: center;
 }
 
 .overview_box {
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 table {
-    border-collapse: collapse; 
-    margin: 60px auto;
+  border-collapse: collapse;
+  margin: 60px auto;
 }
 
 .detail td {
-    border-bottom: 1px solid #FFFFFF;
-    text-align: left;
-    vertical-align: top;
-    padding: 1em;
-    font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
-    
+  border-bottom: 1px solid #ffffff;
+  text-align: left;
+  vertical-align: top;
+  padding: 1em;
+  font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
 }
 
 .recruit {
-    width: 80%;
-    margin:0 auto;
+  width: 80%;
+  margin: 0 auto;
 }
 
-
 .recruit_ttl {
-    font-size: clamp(0.875rem, 0.699rem + 0.88vw, 1.25rem);
-    margin-top: 60px;
-    margin-bottom: 40px;
+  font-size: clamp(0.875rem, 0.699rem + 0.88vw, 1.25rem);
+  margin-top: 60px;
+  margin-bottom: 40px;
 }
 
 .recruit_ttl p {
-    line-height: 50px;
-    border-bottom: 1px solid #FFFFFF;   
-    display: inline-block;
+  line-height: 50px;
+  border-bottom: 1px solid #ffffff;
+  display: inline-block;
 }
 
 .recruit_text {
-    margin: 0 auto;
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    line-height: 1.6;
-    text-align: left;
+  margin: 0 auto;
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  line-height: 1.6;
+  text-align: left;
 }
 
 .contact {
-    margin: 0 auto;
+  margin: 0 auto;
 }
-
-
 
 /*以下ポートフォリオから*/
 div.contactpage main div.contact_text {
-    text-align: center;
-    margin-top: 100px;
+  text-align: center;
+  margin-top: 100px;
 }
 
 div.contactpage main div.contact_text p.title_en {
-    font-size: 24px;
-    font-weight: bold;
-    margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 25px;
 }
 
 div.contactpage main div.contact_text h2 {
-    font-size: 40px;
-    font-weight: bold;
-    margin-bottom: 25px;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 25px;
 }
 
 .form_box {
-    margin: 0 auto;
-    width: 380px;
-    padding-top: 40px;
+  margin: 0 auto;
+  width: 380px;
+  padding-top: 40px;
 }
 
 .btn_primary {
-    margin: 0 auto;
-    border: 1px solid #FFFFFF;
-    background-color: #333333;
-    color: #fff;
-    cursor: pointer;
-    display: block;
-    font-weight: bold;
-    line-height: 1;
-    max-width: 169px;
-    padding: 20px;
-    text-align: center;
-    transition: background-color .3s ease-in-out, color .3s ease-in-out;
-    width: 100%;
-    &:hover {
-        background-color: #008CD6;
-        color: #FFFFFF;
-    }
+  margin: 0 auto;
+  border: 1px solid #ffffff;
+  background-color: #333333;
+  color: #fff;
+  cursor: pointer;
+  display: block;
+  font-weight: bold;
+  line-height: 1;
+  max-width: 169px;
+  padding: 20px;
+  text-align: center;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  width: 100%;
+  &:hover {
+    background-color: #008cd6;
+    color: #ffffff;
+  }
 }
 .form {
-    text-align: center;
+  text-align: center;
 }
 .form_list {
-        margin-top: 24px;
-        justify-content: left;
-        align-items: baseline;
-        gap: 1.5em;
-    }
-    
+  margin-top: 24px;
+  justify-content: left;
+  align-items: baseline;
+  gap: 1.5em;
+}
 
 .form_title {
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    text-align: left;
-    /*.required {
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  text-align: left;
+  /*.required {
         color: #FF0000;
         margin-left: 4px;
     }*/
@@ -412,359 +394,352 @@ div.contactpage main div.contact_text h2 {
 
 .form_input[type="text"],
 .form_input[type="email"] {
-    background-color: #FAFAFA;
-    border: 1px solid #CCC;
-    padding: 14px;
-    &::placeholder {
-        color: #aaa;
-    }
+  background-color: #fafafa;
+  border: 1px solid #ccc;
+  padding: 14px;
+  &::placeholder {
+    color: #aaa;
+  }
 }
 .form_input[type="checkbox"] {
-    margin-right: 4px;
-    appearance: auto;
+  margin-right: 4px;
+  appearance: auto;
 }
 .form_contents {
-    display: flex;
-    flex-direction: column;
-    margin-top: 16px;
-    width: 380px;
-    label {
-        margin-right: 8px;
-    }
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  width: 380px;
+  label {
+    margin-right: 8px;
+  }
 }
 .error {
-    color: red;
-    font-size: 14px;
+  color: red;
+  font-size: 14px;
 }
 .btn_wrap {
-    display: flex;
-    justify-content: right;
-    margin-top: 60px;
-    margin-bottom: 100px;
+  display: flex;
+  justify-content: right;
+  margin-top: 60px;
+  margin-bottom: 100px;
 }
 
 footer {
-
-    background-image: url(https://placehold.jp/1000x600.png);
-    background-position: center;
+  background-image: url(https://placehold.jp/1000x600.png);
+  background-position: center;
 }
 
 .footer_box {
-    margin:0 auto;
-    width: 256px;
-    text-align: center;
-    padding-top: 130px;
-
+  margin: 0 auto;
+  width: 256px;
+  text-align: center;
+  padding-top: 130px;
 }
 
-.menu, .foot_menu {
-
-    flex-wrap: wrap;
-    font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-    justify-content: space-between;
+.menu,
+.foot_menu {
+  flex-wrap: wrap;
+  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  justify-content: space-between;
 }
 
 .menu_box {
-    margin-top: 108px;
-
+  margin-top: 108px;
 }
 
 .info {
-    border-top: 1px solid #FFFFFF;
-    border-bottom: 1px solid #FFFFFF;
-    margin:50px 0;
-    padding-top: 35px;
-    padding-bottom: 35px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  margin: 50px 0;
+  padding-top: 35px;
+  padding-bottom: 35px;
 }
 
 .tel {
-    font-size: clamp(1.25rem, 1.132rem + 0.59vw, 1.5rem);
+  font-size: clamp(1.25rem, 1.132rem + 0.59vw, 1.5rem);
 }
 
 .copyright {
-    font-size: 10px;
-    color: #B4A566;
-    padding-bottom: 30px;
+  font-size: 10px;
+  color: #b4a566;
+  padding-bottom: 30px;
 }
 
 .swiper--wrapper {
-    /* wrapperのサイズを調整 */
-    width: 100%;
+  /* wrapperのサイズを調整 */
+  width: 100%;
+}
 
-  }
-  
-  .swiper-slide {
-    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
-    color: #ffffff;
-    width: 100%;
-    text-align: center;
-    height: 560px;
-  }
+.swiper-slide {
+  /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
+  color: #ffffff;
+  width: 100%;
+  text-align: center;
+  height: 560px;
+}
 
-  .swiper-slide:nth-child(3n + 1) {
-    background-color: #ff004c;
-    background-image: url(https://placehold.jp/1000x560.png);
-  }
-  
-  .swiper-slide:nth-child(3n + 2) {
-    background-color: #fcd500;
-  }
-  
-  .swiper-slide:nth-child(3n + 3) {
-    background-color: #53c638;
-  }
-  
-  .swiper-pagination-bullet {
-    width: 10px !important;
-    height: 10px !important;
-    margin: 0 0 0 10px !important;
-    background: #333 !important;
-  }
-  
-  /*
+.swiper-slide:nth-child(3n + 1) {
+  background-color: #ff004c;
+  background-image: url(https://placehold.jp/1000x560.png);
+}
+
+.swiper-slide:nth-child(3n + 2) {
+  background-color: #fcd500;
+}
+
+.swiper-slide:nth-child(3n + 3) {
+  background-color: #53c638;
+}
+
+.swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  margin: 0 0 0 10px !important;
+  background: #333 !important;
+}
+
+/*
   .swiper-pagination-bullet:first-child {
     margin: 0 !important;
   }
     */
 
-    /*以下ハンバーガーメニュー*/
+/*以下ハンバーガーメニュー*/
 
-    nav{
-        width: 100%;
-        height: 70px;
-        position: relative;
-       }
-        
-       .drawer{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        position: relative;
-        height: 70px;
-        padding: 0 1em;
-        background-color: rgba(0, 0, 0, 0.1);
-       }
-        
-       /*ナビゲーション部分*/
-        
-       .menu ul li a {
-       display:block;
-       font-weight:200;
-       padding: 0.8rem;
-       border-bottom: 0.5px solid #CCC;
-         color:#FFFFFF;
-         text-decoration:none;
-       }
-        
-        
-       .menu ul li a:hover {
-        background-color:rgba(0,0,0,0.5);
-        }
-        
-        
-       .menu{
-         text-align:center;
-         background-color:rgba(0,0,0,0.1);
-         transition: 0.5s ease;/*滑らかに表示*/
-         transform: translateX(100%);
-       }
-         
-       /*  transform: translateX(-100%);/*右から出す場合は、マイナス100%としてください*/
-       .menu.open {
-        -webkit-transform: translateX(0%);
-        transform: translateX(0%);/*メニューを元の位置へ戻す*/
-       }
+nav {
+  width: 100%;
+  height: 70px;
+  position: relative;
+}
 
-       h2.none {
-        z-index:-999;
-       }
-        
-       /*トグルボタンのスタイルを指定*/
-       .Toggle {
-           display: block;
-           position: fixed;    /* bodyに対しての絶対位置指定 */
-           width: 42px;
-           height: 42px;
-           cursor: pointer;
-           z-index: 3;
-         right:15px;
-       }
-        
-       .Toggle span {
-           display: block;
-           position: absolute;
-           width: 100%;
-           border-bottom: solid 3px #FFFFFF;
-           -webkit-transition: .35s ease-in-out;	/*変化の速度を指定*/
-           -moz-transition: .35s ease-in-out;		/*変化の速度を指定*/
-           transition: .35s ease-in-out;			/*変化の速度を指定*/
-        
-       }
-        /*各ボーダー少しずつずらす*/
-       .Toggle span:nth-child(1) {
-           top:5px;
-       }
-        .Toggle span:nth-child(2) {
-           top: 18px;
-       }
-        .Toggle span:nth-child(3) {
-           top: 32px;
-       }
-       .Toggle.active span:nth-child(1) {
-           top: 18px;
-       /* 1番目のspanをマイナス45度に */
-           -webkit-transform: rotate(-45deg);
-           -moz-transform: rotate(-45deg);
-           transform: rotate(-45deg);
-       }
-        
-       /* 2番目と3番目のspanを45度に */
-       .Toggle.active span:nth-child(2),
-       .Toggle.active span:nth-child(3) {
-           top: 18px;
-           -webkit-transform: rotate(45deg);
-           -moz-transform: rotate(45deg);
-           transform: rotate(45deg);
-       }
-        
-       /*----------------------------------ここからPCモニターの記述-----------*/
-       @media screen and (min-width: 768px) {
-        
-       /*ロゴの大きさを調整*/
-       #logo img{max-width:150px;}	
-           
-       nav{
-        display: flex;
-       }
-        
-       .Toggle{
-        display: none;
-       }
-       .menu{
-       width: 100%;
-       font-size:0.9em;
-       background-color: transparent;
-       -webkit-transform: translateX(0);
-       transform: translateX(0);
-       }
-       .menu ul{
-        height: 70px;
-        display: flex;
-        justify-content: flex-end;
-        align-items: center;
-        background-color: rgba(0, 0, 0, 0.1);
-       }
-       .menu ul li a{
-        padding: 0 1em;
-        border-bottom: none;
-       }
-       .menu ul li a:hover{
-       background-color:transparent;
-       }
+.drawer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  height: 70px;
+  padding: 0 1em;
+  background-color: rgba(0, 0, 0, 0.1);
+}
 
-       .pc_none {
-        display: none;
-       }
-       }
+/*ナビゲーション部分*/
 
+.menu ul li a {
+  display: block;
+  font-weight: 200;
+  padding: 0.8rem;
+  border-bottom: 0.5px solid #ccc;
+  color: #ffffff;
+  text-decoration: none;
+}
 
+.menu ul li a:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.menu {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.1);
+  transition: 0.5s ease; /*滑らかに表示*/
+  transform: translateX(100%);
+}
+
+/*  transform: translateX(-100%);/*右から出す場合は、マイナス100%としてください*/
+.menu.open {
+  -webkit-transform: translateX(0%);
+  transform: translateX(0%); /*メニューを元の位置へ戻す*/
+}
+
+h2.none {
+  z-index: -999;
+}
+
+/*トグルボタンのスタイルを指定*/
+.Toggle {
+  display: block;
+  position: fixed; /* bodyに対しての絶対位置指定 */
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  z-index: 3;
+  right: 15px;
+}
+
+.Toggle span {
+  display: block;
+  position: absolute;
+  width: 100%;
+  border-bottom: solid 3px #ffffff;
+  -webkit-transition: 0.35s ease-in-out; /*変化の速度を指定*/
+  -moz-transition: 0.35s ease-in-out; /*変化の速度を指定*/
+  transition: 0.35s ease-in-out; /*変化の速度を指定*/
+}
+/*各ボーダー少しずつずらす*/
+.Toggle span:nth-child(1) {
+  top: 5px;
+}
+.Toggle span:nth-child(2) {
+  top: 18px;
+}
+.Toggle span:nth-child(3) {
+  top: 32px;
+}
+.Toggle.active span:nth-child(1) {
+  top: 18px;
+  /* 1番目のspanをマイナス45度に */
+  -webkit-transform: rotate(-45deg);
+  -moz-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+}
+
+/* 2番目と3番目のspanを45度に */
+.Toggle.active span:nth-child(2),
+.Toggle.active span:nth-child(3) {
+  top: 18px;
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+/*----------------------------------ここからPCモニターの記述-----------*/
+@media screen and (min-width: 768px) {
+  /*ロゴの大きさを調整*/
+  #logo img {
+    max-width: 150px;
+  }
+
+  nav {
+    display: flex;
+  }
+
+  .Toggle {
+    display: none;
+  }
+  .menu {
+    width: 100%;
+    font-size: 0.9em;
+    background-color: transparent;
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
+  }
+  .menu ul {
+    height: 70px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .menu ul li a {
+    padding: 0 1em;
+    border-bottom: none;
+  }
+  .menu ul li a:hover {
+    background-color: transparent;
+  }
+
+  .pc_none {
+    display: none;
+  }
+}
 
 /*▲*/
 
+@media screen and (max-width: 768px) {
+  /* 768px以下に適用されるCSS（タブレット用） */
+  .nav ul {
+    display: none;
+    justify-content: none;
+  }
 
-    @media screen and (max-width: 768px) {
-        /* 768px以下に適用されるCSS（タブレット用） */
-        .nav ul{
-            display: none;
-            justify-content: none;
-        }
+  .swiper-slide img {
+    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
+    height: 1024px;
+    object-fit: cover;
+    object-position: center;
+  }
 
-        .swiper-slide img{
-            /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
-            height: 1024px;
-            object-fit: cover;
-            object-position: center;
-          }
+  h2 {
+    top: 50%;
+  }
+}
+@media screen and (max-width: 375px) {
+  /* 375px以下に適用されるCSS（スマホ用） */
 
-          h2{
-            top: 50%;
-          }
-    }
-    @media screen and (max-width: 375px) {
-        /* 375px以下に適用されるCSS（スマホ用） */
+  .swiper-slide img {
+    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
+    height: 667px;
+    object-fit: cover;
+    object-position: center;
+  }
 
+  .works .flexbox,
+  .client .flexbox {
+    flex-direction: column;
+  }
+  .culm1,
+  .culm2 {
+    text-align: left;
+    row-gap: 50px;
+  }
+  .culm2 ul {
+    order: 1;
+  }
 
-        .swiper-slide img{
-            /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
-            height: 667px;
-            object-fit: cover;
-            object-position: center;
-          }
+  .box1 {
+    width: calc((100% - 10%) / 2);
+  }
 
+  .works,
+  .client {
+    width: 80%;
+    margin: 0 auto;
+  }
 
-        .works .flexbox, .client .flexbox{
-            flex-direction: column; 
-        }
-        .culm1, .culm2 {
-            text-align: left;
-            row-gap: 50px;
-        }
-        .culm2 ul{
-            order: 1;
-        }
+  .identity::before {
+    height: 584px;
+  }
 
-        .box1 {
-            width: calc((100% - 10%) / 2);
-        }
+  .logo {
+    width: 127px;
+    margin: 0;
+  }
 
-        .works, .client {
-            width: 80%;
-            margin: 0 auto;
-        }
+  h2 {
+    top: 40%;
+  }
 
-        .identity::before {
-            height: 584px;
-        }
+  .form_contents {
+    margin-top: 16px;
+  }
 
-        .logo {
-            width: 127px;
-            margin: 0;
-        }
+  .form_title,
+  .form_box,
+  .contacrt,
+  .form_contents {
+    width: 300px;
+  }
+  .footer_box {
+    padding-top: 80px;
+  }
 
-        h2 {
-            top: 40%;
-        }
+  .menu_box {
+    margin-top: 45px;
+  }
 
+  .ourservice_box .imagebox {
+    row-gap: 25px;
+  }
+}
 
-        .form_contents {
-            margin-top: 16px;
-        }
-        
-        .form_title, .form_box, .contacrt, .form_contents{
-            width: 300px;
-        }
-        .footer_box {
-            padding-top: 80px;
-        }
+.thanks {
+  font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
+  margin: 30% auto 20% auto;
+  width: 70%;
+  text-align: left;
+}
 
-        .menu_box {
-            margin-top: 45px;
-        }
-
-        .ourservice_box .imagebox{
-            row-gap: 25px;
-        }
-
-    }
-
-    .thanks {
-        font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
-        margin: 30% auto 20% auto;
-        width: 70%;
-        text-align: left;
-    }
-
-    .thanks p {
-        font-size: clamp(1.125rem, 0.949rem + 0.88vw, 1.5rem);
-    }
+.thanks p {
+  font-size: clamp(1.125rem, 0.949rem + 0.88vw, 1.5rem);
+}
