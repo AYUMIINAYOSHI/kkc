@@ -61,7 +61,6 @@ footer .logo {
 .navitem {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   font-weight: bold;
-  white-space: nowrap;
 }
 
 .arrow img {
@@ -75,40 +74,11 @@ footer .logo {
   box-sizing: border-box;
 }
 
-/* 擬似要素でテキストを表示 */
-.navitem a::after {
-  display: block;
+.subtext {
   font-size: 10px;
   font-weight: lighter;
   text-align: center;
   color: #008cd6;
-}
-.service a::after {
-  content: "Service";
-}
-
-.identity a::after {
-  content: "Identity";
-}
-
-.works a::after {
-  content: "Works";
-}
-
-.businessclient a::after {
-  content: "Business client";
-}
-
-.company a::after {
-  content: "Company";
-}
-
-.recruit a::after {
-  content: "Recruit";
-}
-
-.contact a::after {
-  content: "Contact";
 }
 
 h2 {
@@ -531,7 +501,6 @@ nav {
   font-weight: 200;
   padding: 0.8rem;
   border-bottom: 0.5px solid #ccc;
-  color: #ffffff;
   text-decoration: none;
 }
 
