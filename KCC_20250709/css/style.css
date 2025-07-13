@@ -63,6 +63,10 @@ footer .logo {
   font-weight: bold;
 }
 
+.plumbing.job_tts.flexbox.arrow {
+  cursor: pointer;
+}
+
 .arrow img {
   width: 12px;
 }
@@ -134,14 +138,14 @@ h2 a::after {
   margin-bottom: 60px;
 }
 
-.ourservice_box .imagebox {
+.imagebox {
   width: 100%;
   justify-content: space-between;
   flex-wrap: wrap;
   row-gap: 40px;
 }
 
-.ourservice_box .imagebox:nth-child(2) {
+.imagebox:nth-child(2) {
   padding-bottom: 0px;
 }
 
@@ -701,7 +705,7 @@ h2.none {
     margin-top: 45px;
   }
 
-  .ourservice_box .imagebox {
+  .imagebox {
     row-gap: 25px;
   }
 }
