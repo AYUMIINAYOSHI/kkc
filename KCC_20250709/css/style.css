@@ -86,7 +86,7 @@ footer .logo {
   display: inline-block;
 }
 
-h2 {
+.section_ttl {
   font-size: clamp(2.5rem, 1.912rem + 2.94vw, 3.75rem);
   color: #b4a666;
   font-weight: bold;
@@ -121,7 +121,7 @@ h2 a::after {
   display: inline-block;
 }
 
-h3 {
+.ja_ttl {
   font-weight: bold;
   font-size: clamp(1rem, 0.529rem + 2.35vw, 2rem);
   color: #ffffff;
