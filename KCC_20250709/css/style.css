@@ -266,10 +266,32 @@ h2 a::after {
   display: none;
 }
 
-.overview {
+/*
+
+#overview {
   background-image: url(https://placehold.jp/1000x1275.png);
   padding-bottom: 5%;
   background-position: center;
+}
+
+*/
+
+#overview {
+  position: relative;
+}
+
+.overview_img {
+  position: absolute;
+  margin-block: -150px;
+  height: clamp(62.5rem, 54.412rem + 40.44vw, 79.688rem);
+  z-index: -1;
+  display: flex;
+}
+
+.overview_img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 .overview_box {
@@ -293,6 +315,7 @@ table {
   font-size: clamp(0.875rem, 0.699rem + 0.88vw, 1.25rem);
   margin-top: 60px;
   margin-bottom: 40px;
+  text-align: center;
 }
 
 .recruit_ttl p {
@@ -493,6 +516,7 @@ nav {
   width: 100%;
   height: 70px;
   position: relative;
+  background-color: rgba(0, 0, 0, 0.1);
 }
 
 .drawer {
@@ -503,7 +527,6 @@ nav {
   position: relative;
   height: 70px;
   padding: 0 1em;
-  background-color: rgba(0, 0, 0, 0.1);
 }
 
 /*ナビゲーション部分*/
@@ -522,7 +545,6 @@ nav {
 
 .menu {
   text-align: center;
-  background-color: rgba(0, 0, 0, 0.1);
   transition: 0.5s ease; /*滑らかに表示*/
   transform: translateX(100%);
 }
@@ -610,7 +632,6 @@ h2.none {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.1);
     gap: 30px;
     padding-right: 1em;
   }
@@ -642,8 +663,8 @@ h2.none {
     object-position: center;
   }
 
-  h2 {
-    top: 50%;
+  .section_ttl {
+    top: 60%;
   }
 
   .work_box,
@@ -652,8 +673,13 @@ h2.none {
     row-gap: 50px;
     flex-direction: column;
   }
+
   .client_box ul {
     order: 1;
+  }
+
+  .overview_img {
+    margin-block: -150px;
   }
 }
 @media screen and (max-width: 375px) {
@@ -679,6 +705,10 @@ h2.none {
   .client {
     width: 80%;
     margin: 0 auto;
+  }
+
+  .overview_img {
+    margin-block: -110px;
   }
 
   .logo {
