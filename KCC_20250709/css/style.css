@@ -135,7 +135,7 @@ h2 a::after {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   text-align: left;
   line-height: 1.6;
-  margin-bottom: 60px;
+  padding-bottom: 60px;
 }
 
 .imagebox {
@@ -186,11 +186,21 @@ h2 a::after {
   width: 500px;
 }
 
-.identity {
+#identity {
   position: relative;
 }
 
-.identity::before {
+#identity img {
+  position: absolute;
+  width: 100vw;
+  height: 519px;
+  margin-block: -223px;
+  z-index: -1;
+  object-fit: cover;
+}
+
+/*
+.identity_box::before {
   content: "";
   position: absolute;
   width: 100vw;
@@ -202,6 +212,7 @@ h2 a::after {
   max-width: 1000px;
   background-position: center;
 }
+*/
 
 .plumbing {
   margin: 0;
@@ -608,6 +619,7 @@ h2.none {
     align-items: center;
     background-color: rgba(0, 0, 0, 0.1);
     gap: 30px;
+    padding-right: 1em;
   }
   .menu ul li a {
     border-bottom: none;
@@ -659,9 +671,15 @@ h2.none {
   .culm2 {
     text-align: left;
     row-gap: 50px;
+    flex-direction: column;
   }
   .culm2 ul {
     order: 1;
+  }
+
+  #identity img {
+    margin-block: -200px;
+    min-width: 375px;
   }
 
   .box1 {
@@ -672,10 +690,6 @@ h2.none {
   .client {
     width: 80%;
     margin: 0 auto;
-  }
-
-  .identity::before {
-    height: 584px;
   }
 
   .logo {
