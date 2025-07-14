@@ -10,7 +10,8 @@ body {
   max-width: 1000px;
 }
 
-.ourservice,
+#ourservice,
+#recruit,
 .identity_box {
   width: 80%;
   margin: 0 auto;
@@ -158,31 +159,28 @@ h2 a::after {
   margin: 0;
 }
 
-.culm1 {
+.work_box {
   margin-top: 60px;
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  line-height: 2;
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-  white-space: nowrap;
 }
 
 .client {
   padding-bottom: 80px;
 }
 
-.culm2 {
+.client_box {
   margin-top: 60px;
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  line-height: 2;
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   white-space: nowrap;
 }
 
-.culm2 img {
+.client_box img {
   width: 500px;
 }
 
@@ -289,11 +287,6 @@ table {
   vertical-align: top;
   padding: 1em;
   font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
-}
-
-.recruit {
-  width: 80%;
-  margin: 0 auto;
 }
 
 .recruit_ttl {
@@ -652,6 +645,16 @@ h2.none {
   h2 {
     top: 50%;
   }
+
+  .work_box,
+  .client_box {
+    text-align: left;
+    row-gap: 50px;
+    flex-direction: column;
+  }
+  .client_box ul {
+    order: 1;
+  }
 }
 @media screen and (max-width: 375px) {
   /* 375px以下に適用されるCSS（スマホ用） */
@@ -661,20 +664,6 @@ h2.none {
     height: 667px;
     object-fit: cover;
     object-position: center;
-  }
-
-  .works .flexbox,
-  .client .flexbox {
-    flex-direction: column;
-  }
-  .culm1,
-  .culm2 {
-    text-align: left;
-    row-gap: 50px;
-    flex-direction: column;
-  }
-  .culm2 ul {
-    order: 1;
   }
 
   #identity img {
