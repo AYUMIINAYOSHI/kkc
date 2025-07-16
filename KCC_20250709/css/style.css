@@ -45,6 +45,11 @@ header {
   margin: 0;
 }
 
+.top {
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
+}
+
 footer .logo {
   margin: 0 auto;
 }
@@ -296,6 +301,7 @@ h2 a::after {
 
 .overview_box {
   margin: 0 auto;
+  padding-top: 80px;
 }
 
 table {
@@ -329,6 +335,18 @@ table {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   line-height: 1.6;
   text-align: left;
+}
+
+.recruit_unit span.bold {
+  padding-right: 10px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.faq {
+  padding-top: 30px;
 }
 
 .contact {
@@ -378,9 +396,7 @@ div.contactpage main div.contact_text h2 {
     color: #ffffff;
   }
 }
-.form {
-  text-align: center;
-}
+
 .form_list {
   margin-top: 24px;
   justify-content: left;
@@ -402,22 +418,26 @@ div.contactpage main div.contact_text h2 {
   background-color: #fafafa;
   border: 1px solid #ccc;
   padding: 14px;
+  width: 100%;
   &::placeholder {
     color: #aaa;
   }
+  box-sizing: border-box;
 }
 .form_input[type="checkbox"] {
   margin-right: 4px;
   appearance: auto;
 }
+
+textarea.form_input {
+  height: 190px;
+}
+
 .form_contents {
   display: flex;
   flex-direction: column;
   margin-top: 16px;
   width: 380px;
-  label {
-    margin-right: 8px;
-  }
 }
 .error {
   color: red;
@@ -433,6 +453,9 @@ div.contactpage main div.contact_text h2 {
 footer {
   background-image: url(https://placehold.jp/1000x600.png);
   background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
 }
 
 .footer_box {
@@ -468,7 +491,7 @@ footer {
 .copyright {
   font-size: 10px;
   color: #b4a566;
-  padding-bottom: 30px;
+  padding-bottom: 10px;
 }
 
 .swiper--wrapper {
@@ -486,7 +509,6 @@ footer {
 
 .swiper-slide:nth-child(3n + 1) {
   background-color: #ff004c;
-  background-image: url(https://placehold.jp/1000x560.png);
 }
 
 .swiper-slide:nth-child(3n + 2) {
@@ -513,7 +535,8 @@ footer {
 /*以下ハンバーガーメニュー*/
 
 nav {
-  width: 100%;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
   height: 70px;
   position: relative;
   background-color: rgba(0, 0, 0, 0.1);
@@ -555,8 +578,8 @@ nav {
   transform: translateX(0%); /*メニューを元の位置へ戻す*/
 }
 
-h2.none {
-  z-index: -999;
+.section_ttl.none {
+  display: none;
 }
 
 /*トグルボタンのスタイルを指定*/
@@ -656,6 +679,17 @@ h2.none {
     justify-content: none;
   }
 
+  .navlist {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .menu ul li a {
+    margin: 0 auto;
+    border-bottom: none;
+    padding: 10px;
+  }
+
   .swiper-slide img {
     /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
     height: 1024px;
@@ -664,7 +698,7 @@ h2.none {
   }
 
   .section_ttl {
-    top: 60%;
+    top: 50%;
   }
 
   .work_box,
@@ -718,6 +752,11 @@ h2.none {
 
   h2 {
     top: 40%;
+  }
+
+  .recruit_unit {
+    flex-direction: column;
+    padding-top: 5px;
   }
 
   .form_contents {
