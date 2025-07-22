@@ -10,7 +10,8 @@ body {
   max-width: 1000px;
 }
 
-.ourservice,
+#ourservice,
+#recruit,
 .identity_box {
   width: 80%;
   margin: 0 auto;
@@ -44,6 +45,11 @@ header {
   margin: 0;
 }
 
+.top {
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
+}
+
 footer .logo {
   margin: 0 auto;
 }
@@ -61,7 +67,10 @@ footer .logo {
 .navitem {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   font-weight: bold;
-  white-space: nowrap;
+}
+
+.plumbing.job_tts.flexbox.arrow {
+  cursor: pointer;
 }
 
 .arrow img {
@@ -75,43 +84,19 @@ footer .logo {
   box-sizing: border-box;
 }
 
-/* 擬似要素でテキストを表示 */
-.navitem a::after {
-  display: block;
+.maintext {
+  display: inline-block;
+}
+
+.subtext {
   font-size: 10px;
   font-weight: lighter;
   text-align: center;
   color: #008cd6;
-}
-.service a::after {
-  content: "Service";
+  display: inline-block;
 }
 
-.identity a::after {
-  content: "Identity";
-}
-
-.works a::after {
-  content: "Works";
-}
-
-.businessclient a::after {
-  content: "Business client";
-}
-
-.company a::after {
-  content: "Company";
-}
-
-.recruit a::after {
-  content: "Recruit";
-}
-
-.contact a::after {
-  content: "Contact";
-}
-
-h2 {
+.section_ttl {
   font-size: clamp(2.5rem, 1.912rem + 2.94vw, 3.75rem);
   color: #b4a666;
   font-weight: bold;
@@ -133,9 +118,8 @@ h2 a::after {
   margin-top: 0.5rem;
 }
 
-.contents {
+.menu_ttl {
   text-align: center;
-  margin: 0 auto;
 }
 
 .en_ttl {
@@ -146,7 +130,7 @@ h2 a::after {
   display: inline-block;
 }
 
-h3 {
+.ja_ttl {
   font-weight: bold;
   font-size: clamp(1rem, 0.529rem + 2.35vw, 2rem);
   color: #ffffff;
@@ -157,17 +141,17 @@ h3 {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   text-align: left;
   line-height: 1.6;
-  margin-bottom: 60px;
+  padding-bottom: 60px;
 }
 
-.ourservice_box .imagebox {
+.imagebox {
   width: 100%;
   justify-content: space-between;
   flex-wrap: wrap;
   row-gap: 40px;
 }
 
-.ourservice_box .imagebox:nth-child(2) {
+.imagebox:nth-child(2) {
   padding-bottom: 0px;
 }
 
@@ -180,39 +164,46 @@ h3 {
   margin: 0;
 }
 
-.culm1 {
+.work_box {
   margin-top: 60px;
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  line-height: 2;
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
-  white-space: nowrap;
 }
 
 .client {
   padding-bottom: 80px;
 }
 
-.culm2 {
+.client_box {
   margin-top: 60px;
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  line-height: 2;
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   white-space: nowrap;
 }
 
-.culm2 img {
+.client_box img {
   width: 500px;
 }
 
-.identity {
+#identity {
   position: relative;
 }
 
-.identity::before {
+#identity img {
+  position: absolute;
+  width: 100vw;
+  height: 519px;
+  margin-block: -223px;
+  z-index: -1;
+  object-fit: cover;
+}
+
+/*
+.identity_box::before {
   content: "";
   position: absolute;
   width: 100vw;
@@ -224,6 +215,7 @@ h3 {
   max-width: 1000px;
   background-position: center;
 }
+*/
 
 .plumbing {
   margin: 0;
@@ -279,14 +271,37 @@ h3 {
   display: none;
 }
 
-.overview {
+/*
+
+#overview {
   background-image: url(https://placehold.jp/1000x1275.png);
   padding-bottom: 5%;
   background-position: center;
 }
 
+*/
+
+#overview {
+  position: relative;
+}
+
+.overview_img {
+  position: absolute;
+  margin-block: -150px;
+  height: clamp(62.5rem, 54.412rem + 40.44vw, 79.688rem);
+  z-index: -1;
+  display: flex;
+}
+
+.overview_img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 .overview_box {
   margin: 0 auto;
+  padding-top: 80px;
 }
 
 table {
@@ -302,15 +317,11 @@ table {
   font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
 }
 
-.recruit {
-  width: 80%;
-  margin: 0 auto;
-}
-
 .recruit_ttl {
   font-size: clamp(0.875rem, 0.699rem + 0.88vw, 1.25rem);
   margin-top: 60px;
   margin-bottom: 40px;
+  text-align: center;
 }
 
 .recruit_ttl p {
@@ -324,6 +335,18 @@ table {
   font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
   line-height: 1.6;
   text-align: left;
+}
+
+.recruit_unit span.bold {
+  padding-right: 10px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.faq {
+  padding-top: 30px;
 }
 
 .contact {
@@ -373,9 +396,7 @@ div.contactpage main div.contact_text h2 {
     color: #ffffff;
   }
 }
-.form {
-  text-align: center;
-}
+
 .form_list {
   margin-top: 24px;
   justify-content: left;
@@ -397,22 +418,26 @@ div.contactpage main div.contact_text h2 {
   background-color: #fafafa;
   border: 1px solid #ccc;
   padding: 14px;
+  width: 100%;
   &::placeholder {
     color: #aaa;
   }
+  box-sizing: border-box;
 }
 .form_input[type="checkbox"] {
   margin-right: 4px;
   appearance: auto;
 }
+
+textarea.form_input {
+  height: 190px;
+}
+
 .form_contents {
   display: flex;
   flex-direction: column;
   margin-top: 16px;
   width: 380px;
-  label {
-    margin-right: 8px;
-  }
 }
 .error {
   color: red;
@@ -428,6 +453,9 @@ div.contactpage main div.contact_text h2 {
 footer {
   background-image: url(https://placehold.jp/1000x600.png);
   background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
 }
 
 .footer_box {
@@ -463,7 +491,7 @@ footer {
 .copyright {
   font-size: 10px;
   color: #b4a566;
-  padding-bottom: 30px;
+  padding-bottom: 10px;
 }
 
 .swiper--wrapper {
@@ -481,7 +509,6 @@ footer {
 
 .swiper-slide:nth-child(3n + 1) {
   background-color: #ff004c;
-  background-image: url(https://placehold.jp/1000x560.png);
 }
 
 .swiper-slide:nth-child(3n + 2) {
@@ -508,9 +535,11 @@ footer {
 /*以下ハンバーガーメニュー*/
 
 nav {
-  width: 100%;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
   height: 70px;
   position: relative;
+  background-color: rgba(0, 0, 0, 0.1);
 }
 
 .drawer {
@@ -521,18 +550,16 @@ nav {
   position: relative;
   height: 70px;
   padding: 0 1em;
-  background-color: rgba(0, 0, 0, 0.1);
 }
 
 /*ナビゲーション部分*/
 
 .menu ul li a {
-  display: block;
+  display: flex;
   font-weight: 200;
-  padding: 0.8rem;
   border-bottom: 0.5px solid #ccc;
-  color: #ffffff;
   text-decoration: none;
+  flex-direction: column;
 }
 
 .menu ul li a:hover {
@@ -541,7 +568,6 @@ nav {
 
 .menu {
   text-align: center;
-  background-color: rgba(0, 0, 0, 0.1);
   transition: 0.5s ease; /*滑らかに表示*/
   transform: translateX(100%);
 }
@@ -552,8 +578,8 @@ nav {
   transform: translateX(0%); /*メニューを元の位置へ戻す*/
 }
 
-h2.none {
-  z-index: -999;
+.section_ttl.none {
+  display: none;
 }
 
 /*トグルボタンのスタイルを指定*/
@@ -629,10 +655,10 @@ h2.none {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.1);
+    gap: 30px;
+    padding-right: 1em;
   }
   .menu ul li a {
-    padding: 0 1em;
     border-bottom: none;
   }
   .menu ul li a:hover {
@@ -653,6 +679,17 @@ h2.none {
     justify-content: none;
   }
 
+  .navlist {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .menu ul li a {
+    margin: 0 auto;
+    border-bottom: none;
+    padding: 10px;
+  }
+
   .swiper-slide img {
     /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
     height: 1024px;
@@ -660,8 +697,23 @@ h2.none {
     object-position: center;
   }
 
-  h2 {
+  .section_ttl {
     top: 50%;
+  }
+
+  .work_box,
+  .client_box {
+    text-align: left;
+    row-gap: 50px;
+    flex-direction: column;
+  }
+
+  .client_box ul {
+    order: 1;
+  }
+
+  .overview_img {
+    margin-block: -150px;
   }
 }
 @media screen and (max-width: 375px) {
@@ -674,17 +726,9 @@ h2.none {
     object-position: center;
   }
 
-  .works .flexbox,
-  .client .flexbox {
-    flex-direction: column;
-  }
-  .culm1,
-  .culm2 {
-    text-align: left;
-    row-gap: 50px;
-  }
-  .culm2 ul {
-    order: 1;
+  #identity img {
+    margin-block: -200px;
+    min-width: 375px;
   }
 
   .box1 {
@@ -697,8 +741,8 @@ h2.none {
     margin: 0 auto;
   }
 
-  .identity::before {
-    height: 584px;
+  .overview_img {
+    margin-block: -110px;
   }
 
   .logo {
@@ -708,6 +752,11 @@ h2.none {
 
   h2 {
     top: 40%;
+  }
+
+  .recruit_unit {
+    flex-direction: column;
+    padding-top: 5px;
   }
 
   .form_contents {
@@ -728,7 +777,7 @@ h2.none {
     margin-top: 45px;
   }
 
-  .ourservice_box .imagebox {
+  .imagebox {
     row-gap: 25px;
   }
 }
