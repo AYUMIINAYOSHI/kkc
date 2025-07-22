@@ -451,11 +451,28 @@ textarea.form_input {
 }
 
 footer {
+  position: relative;
+  /*
   background-image: url(https://placehold.jp/1000x600.png);
   background-position: center;
   background-repeat: no-repeat;
   width: 100vw;
   margin: 0 calc(50% - 50vw);
+  */
+}
+
+.footer_img {
+  position: absolute;
+  width: 100vw;
+  margin: 0 calc(50% - 50vw);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.footer_img img {
+  object-fit: cover;
+  height: 600px;
 }
 
 .footer_box {
@@ -771,6 +788,10 @@ nav {
   }
   .footer_box {
     padding-top: 80px;
+  }
+
+  .footer_img img {
+    height: 500px;
   }
 
   .menu_box {
