@@ -1,96 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/resets.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/resets.css" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="drawer">
+          <h1 class="logo">
+            <a href="#"><img src="./img/logo_white.png" alt="" /></a>
+          </h1>
 
+          <!-- ハンバーガーメニュー部分 -->
+          <div class="Toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
 
-<header>
-    <nav>
-     <div class="drawer">
-       <h1 class="logo"><a href="#"><img src="./img/logo_white.png" alt=""/></a></h1>
-     
-    <!-- ハンバーガーメニュー部分 --> 
-    <div class="Toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-    </div>
-     </div>
-     
-     <div class="menu">
-        <ul class="white"> 
-            <li class="navItem Service"><a href="#ourservice">事業内容</a></li>
-            <li class="navItem Identity"><a href="#identity">会社理念</a></li>
-            <li class="navItem Works"><a href="#works">施工実績</a></li>
-            <li class="navItem Businessclient"><a href="#client">取引先一覧</a></li>
-            <li class="navItem Company"><a href="#overview">会社概要</a></li>
-            <li class="navItem Recruit"><a href="#recruit">求人情報</a></li>
-            <li class="navItem Contact"><a href="#contact">お問い合わせ</a></li>
-          </ul> 
-     </div>
-    </nav>
+        <div class="menu">
+          <ul class="navlist">
+            <li class="navitem flexbox">
+              <a href="#ourservice"
+                ><span class="maintext white">事業内容</span
+                ><span class="subtext">Service</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#identity"
+                ><span class="maintext white">会社理念</span
+                ><span class="subtext">Identity</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#works"
+                ><span class="maintext white">施工実績</span
+                ><span class="subtext">Works</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#client"
+                ><span class="maintext white">主要取引先</span
+                ><span class="subtext">Business client</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#overview"
+                ><span class="maintext white">会社概要</span
+                ><span class="subtext">Company</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#recruit"
+                ><span class="maintext white">求人情報</span
+                ><span class="subtext">Recruit</span></a
+              >
+            </li>
+            <li class="navitem flexbox">
+              <a href="#contact"
+                ><span class="maintext white">お問い合わせ</span
+                ><span class="subtext">Contact</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <div class="thanks white">
-            <p>この度はお問い合わせいただき誠にありがとうございました。</p><br>
-            いただいたメッセージの返信は7日以内に対応させていただきます。
-            返信まで少々お時間をいただけますと幸いです。どうぞよろしくお願いいたします。
-        </div>
+      <div class="thanks white">
+        <p>この度はお問い合わせいただき誠にありがとうございました。</p>
+        <br />
+        いただいたメッセージの返信は7日以内に対応させていただきます。
+        返信まで少々お時間をいただけますと幸いです。どうぞよろしくお願いいたします。
+      </div>
     </main>
 
-
     <footer>
-        <div class="footer_box">
-         <div class="logo">
-             <a href="#">
-             <img src="./img/logo_white.png" alt="">
-             </a>
-         </div>
-     
-         <div class="menu_box">
-             <ul class="foot_menu flexbox white">
-                 <li><a href="index.html#service">事業内容</a></li>
-                 <li><a href="index.html#identity">会社理念</a></li>
-                 <li><a href="index.html#overview">会社概要</a></li>
-             </ul>   
-             <ul class="foot_menu flexbox white">
-                 <li><a href="#works">施工実績</a></li>
-                 <li><a href="#client">お取引先</a></li>
-                 <li><a href="#recruit">求人情報</a></li>
-             </ul>
-         </div>
-     
-         <div class="info">
-             
-             <p class="tel white"><a href="tel:097-507-9051">097-507-9051</a></p>
-             <p class="white">平日8時ー17時</p>
-         </div>
-     
-         <div class="copyright">
-             <p>@2025 KKC Company</p>
-         </div>
-        </div> 
-     </footer>
+      <div class="footer_box">
+        <div class="logo">
+          <a href="#">
+            <img src="./img/logo_white.png" alt="" />
+          </a>
+        </div>
 
-     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
- 
-<script>
-$(function() {
- $('.Toggle').click(function() {
-   $(this).toggleClass('active');
-  $('.menu').toggleClass('open');
-  $('h2').toggleClass('none');
- });
-});
-</script>
+        <div class="footer_img">
+          <img src="https://placehold.jp/1000x600.png" alt="" />
+        </div>
 
-    
-</body>
+        <div class="menu_box">
+          <ul class="foot_menu flexbox white">
+            <li><a href="#ourservice">事業内容</a></li>
+            <li><a href="#identity">会社理念</a></li>
+            <li><a href="#overview">会社概要</a></li>
+          </ul>
+          <ul class="foot_menu flexbox white">
+            <li><a href="#works">施工実績</a></li>
+            <li><a href="#client">お取引先</a></li>
+            <li><a href="#recruit">求人情報</a></li>
+          </ul>
+        </div>
+
+        <div class="info">
+          <p class="tel white"><a href="tel:097-507-9051">097-507-9051</a></p>
+          <p class="white">平日8時ー17時</p>
+        </div>
+
+        <div class="copyright">
+          <p>@2025 KKC Company</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <script>
+      $(function () {
+        $(".Toggle").click(function () {
+          $(this).toggleClass("active");
+          $(".menu").toggleClass("open");
+          $("h2").toggleClass("none");
+        });
+      });
+    </script>
+  </body>
 </html>
