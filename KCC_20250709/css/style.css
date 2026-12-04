@@ -8,6 +8,17 @@ body {
   background-color: #333333;
   width: 100%;
   max-width: 1000px;
+  /* スマホ（iOS）で明朝体にならないよう、ゴシック体を指定 */
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+    "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", Meiryo,
+    sans-serif;
+}
+
+/* フォーム部品は親のフォントを引き継がないため個別に指定 */
+input,
+textarea,
+button {
+  font-family: inherit;
 }
 
 #ourservice,
@@ -707,9 +718,11 @@ nav {
     padding: 10px;
   }
 
+  /* ファーストビューを画面の高さぴったりにする（svhはアドレスバー分を除いた高さ） */
+  .swiper-slide,
   .swiper-slide img {
-    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
-    height: 1024px;
+    height: 100vh;
+    height: 100svh;
     object-fit: cover;
     object-position: center;
   }
@@ -735,13 +748,6 @@ nav {
 }
 @media screen and (max-width: 375px) {
   /* 375px以下に適用されるCSS（スマホ用） */
-
-  .swiper-slide img {
-    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
-    height: 667px;
-    object-fit: cover;
-    object-position: center;
-  }
 
   #identity img {
     margin-block: -200px;
