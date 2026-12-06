@@ -325,7 +325,9 @@ h2 a::after {
 }
 
 table {
-  border-collapse: collapse;
+  /* collapse だと 0.5px の線がスマホで丸められて消えることがあるため、separate＋間隔0 にしている */
+  border-collapse: separate;
+  border-spacing: 0;
   margin: 60px auto;
 }
 
@@ -1225,5 +1227,14 @@ footer {
   textarea.form_input {
     width: 100%;
     box-sizing: border-box;
+  }
+}
+
+/*----------------------------------SP：会社概要の表の線が消えないように-----------*/
+/* 0.5pxだとスマホのブラウザによっては表の線が消えることがあるため、
+   SPの表だけ1pxにして、色を薄くして細く見せる */
+@media screen and (max-width: 768px) {
+  .detail td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
   }
 }
