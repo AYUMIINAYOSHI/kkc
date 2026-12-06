@@ -1238,3 +1238,14 @@ footer {
     border-bottom: 1px solid rgba(255, 255, 255, 0.4);
   }
 }
+
+/*----------------------------------SP：入力時に画面が拡大されないように-----------*/
+/* iPhoneは文字サイズ16px未満の入力欄をタップすると自動で拡大するため、SPの入力欄は16pxにする
+   （viewportで拡大自体を禁止する方法は、文字を拡大したい人が困るので使わない） */
+@media screen and (max-width: 768px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
