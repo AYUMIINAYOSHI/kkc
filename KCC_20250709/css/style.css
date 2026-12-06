@@ -327,7 +327,7 @@ table {
 }
 
 .detail td {
-  border-bottom: 1px solid #ffffff;
+  border-bottom: var(--line);
   text-align: left;
   vertical-align: top;
   padding: 1em;
@@ -343,7 +343,7 @@ table {
 
 .recruit_ttl p {
   line-height: 50px;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: var(--line);
   display: inline-block;
 }
 
@@ -483,13 +483,14 @@ footer {
   width: 100vw;
   margin: 0 calc(50% - 50vw);
   top: 0;
+  bottom: 0; /* フッターの一番下まで写真を敷く */
   left: 0;
   z-index: -1;
 }
 
 .footer_img img {
   object-fit: cover;
-  height: 600px;
+  height: 100%;
 }
 
 .footer_box {
@@ -501,7 +502,7 @@ footer {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  min-height: 533px;
+  min-height: 600px; /* 写真の高さ（1000×600）ぶんフッターの高さを確保 */
 }
 
 .menu,
@@ -522,8 +523,8 @@ footer {
 }
 
 .info {
-  border-top: 1px solid #ffffff;
-  border-bottom: 1px solid #ffffff;
+  border-top: var(--line);
+  border-bottom: var(--line);
   margin: 28px 0 0;
   padding-top: 22px;
   padding-bottom: 22px;
@@ -543,7 +544,7 @@ footer {
   margin-top: auto;
   font-size: 10px;
   color: #b4a566;
-  padding-bottom: 10px;
+  padding-bottom: 28px; /* 写真の一番下から少し上に */
 }
 
 .swiper--wrapper {
@@ -679,6 +680,9 @@ nav {
    見出しの上・最後の要素の下の余白はここで管理するので、個別の margin は0にしている */
 :root {
   --sec-pad: 80px;
+  /* 区切り線：細め（0.5px）＋少し薄い白 */
+  --line-color: rgba(255, 255, 255, 0.5);
+  --line: 0.5px solid var(--line-color);
 }
 
 #ourservice,
@@ -817,10 +821,10 @@ footer {
 }
 
 @media screen and (max-width: 768px) {
-  /* SPは画面の高さの70%（全画面だと長すぎるため） */
+  /* SPは画面の高さの80%（全画面だと長すぎるため） */
   .top .swiper-slide {
-    height: 70vh;
-    height: 70svh;
+    height: 80vh;
+    height: 80svh;
   }
 }
 
@@ -919,8 +923,8 @@ footer {
   top: 0;
   left: 0;
   width: 100%;
-  height: 1px;
-  background-color: rgba(255, 255, 255, 0.7);
+  height: 0;
+  border-top: var(--line);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 1.2s ease 0.4s;
@@ -1091,19 +1095,19 @@ footer {
     padding: 10px;
   }
 
-  /* ファーストビューは画面の高さの70%（svhはアドレスバー分を除いた高さ） */
+  /* ファーストビューは画面の高さの80%（svhはアドレスバー分を除いた高さ） */
   .swiper-slide,
   .swiper-slide img {
-    height: 70vh;
-    height: 70svh;
+    height: 80vh;
+    height: 80svh;
     object-fit: cover;
     object-position: center;
   }
 
-  /* キャッチコピーをメインビジュアル（高さ70svh）の真ん中に */
+  /* キャッチコピーをメインビジュアル（高さ80svh）の真ん中に */
   .section_ttl {
-    top: 35vh;
-    top: 35svh;
+    top: 40vh;
+    top: 40svh;
   }
 
   .work_box,
@@ -1159,11 +1163,7 @@ footer {
   }
   .footer_box {
     padding-top: 80px;
-    min-height: 416px;
-  }
-
-  .footer_img img {
-    height: 500px;
+    min-height: 500px;
   }
 
   .menu_box {
