@@ -2,6 +2,9 @@
 
 html {
   margin: 0 auto;
+  /* 画面幅いっぱい(100vw)の写真がスクロールバーの幅だけはみ出し、
+     ページ下に横スクロールバー（グレーの帯）が出てしまうのを防ぐ */
+  overflow-x: hidden;
 }
 
 body {
@@ -488,9 +491,20 @@ footer {
   z-index: -1;
 }
 
+.footer_img {
+  overflow: hidden;
+}
+
 .footer_img img {
   object-fit: cover;
   height: 100%;
+}
+
+/* 仮画像（PIXTAのカンプ画像）は一番下に白いクレジット帯が入っているため、
+   写真を少し大きくして下端を隠している。正規ライセンス版に差し替えたら、この指定は削除してOK */
+.footer_img img {
+  height: calc(100% + 30px);
+  object-position: center top;
 }
 
 .footer_box {
