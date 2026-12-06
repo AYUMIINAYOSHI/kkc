@@ -108,7 +108,7 @@ footer .logo {
 }
 
 .section_ttl {
-  font-size: clamp(2.5rem, 1.912rem + 2.94vw, 3.75rem);
+  font-size: clamp(2.25rem, 1.8rem + 2.3vw, 3.25rem);
   color: #b4a666;
   font-weight: bold;
   text-align: center;
@@ -123,7 +123,7 @@ footer .logo {
 
 h2 a::after {
   content: "現場に寄り添い、誠実に。";
-  font-size: 20px;
+  font-size: clamp(1rem, 0.9rem + 0.4vw, 1.125rem);
   color: #ffffff;
   display: block;
   margin-top: 0.5rem;
@@ -134,7 +134,11 @@ h2 a::after {
 }
 
 .en_ttl {
-  font-size: clamp(1rem, 0.765rem + 1.18vw, 1.5rem);
+  /* 事業内容01〜05の英語と同じ明朝体（セリフ体） */
+  font-family: "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho",
+    serif;
+  letter-spacing: 0.05em;
+  font-size: clamp(0.9375rem, 0.85rem + 0.4vw, 1.25rem);
   color: #008cd6;
   margin-top: 80px;
   margin-bottom: 20px;
@@ -142,14 +146,15 @@ h2 a::after {
 }
 
 .ja_ttl {
-  font-weight: bold;
-  font-size: clamp(1rem, 0.529rem + 2.35vw, 2rem);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-size: clamp(1rem, 0.85rem + 0.65vw, 1.375rem);
   color: #ffffff;
 }
 
 .text {
   padding-top: 60px;
-  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 0.9375rem); /* 本文 SP14px / PC15px */
   text-align: left;
   line-height: 1.6;
   padding-bottom: 60px;
@@ -180,7 +185,7 @@ h2 a::after {
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 0.9375rem); /* 本文 SP14px / PC15px */
 }
 
 .client {
@@ -192,7 +197,7 @@ h2 a::after {
   justify-content: space-between;
   align-items: center;
   text-align: left;
-  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 0.9375rem); /* 本文 SP14px / PC15px */
   white-space: nowrap;
 }
 
@@ -292,27 +297,28 @@ h2 a::after {
 
 */
 
+/* 会社概要：背景画像をセクションの大きさにぴったり合わせ、中身を上下左右の中央に。
+   （以前は画像を -150px ずらして高さ固定にしていたため、下の求人情報に食い込んでいた） */
 #overview {
   position: relative;
 }
 
 .overview_img {
   position: absolute;
-  margin-block: -150px;
-  height: clamp(62.5rem, 54.412rem + 40.44vw, 79.688rem);
+  inset: 0;
   z-index: -1;
-  display: flex;
 }
 
 .overview_img img {
+  display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
 }
 
 .overview_box {
   margin: 0 auto;
-  padding-top: 80px;
+  padding-top: 0; /* 見出しの margin-top 80px だけにして、上下の余白を80pxでそろえる */
 }
 
 table {
@@ -325,11 +331,11 @@ table {
   text-align: left;
   vertical-align: top;
   padding: 1em;
-  font-size: clamp(0.75rem, 0.632rem + 0.59vw, 1rem);
+  font-size: clamp(0.75rem, 0.68rem + 0.35vw, 0.875rem);
 }
 
 .recruit_ttl {
-  font-size: clamp(0.875rem, 0.699rem + 0.88vw, 1.25rem);
+  font-size: clamp(0.875rem, 0.75rem + 0.6vw, 1.125rem);
   margin-top: 60px;
   margin-bottom: 40px;
   text-align: center;
@@ -343,7 +349,7 @@ table {
 
 .recruit_text {
   margin: 0 auto;
-  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 0.9375rem); /* 本文 SP14px / PC15px */
   line-height: 1.6;
   text-align: left;
 }
@@ -416,7 +422,7 @@ div.contactpage main div.contact_text h2 {
 }
 
 .form_title {
-  font-size: clamp(0.875rem, 0.816rem + 0.29vw, 1rem);
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 0.9375rem); /* 本文 SP14px / PC15px */
   text-align: left;
   /*.required {
         color: #FF0000;
@@ -491,6 +497,11 @@ footer {
   width: 256px;
   text-align: center;
   padding-top: 130px;
+  /* フッターの縦幅は変えずに、ロゴ〜電話番号を上にまとめ、©だけ一番下に置く */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 533px;
 }
 
 .menu,
@@ -501,22 +512,35 @@ footer {
 }
 
 .menu_box {
-  margin-top: 108px;
+  margin-top: 48px;
+}
+
+/* フッターメニューはヘッダーより一回り小さく */
+.foot_menu {
+  font-size: clamp(0.8125rem, 0.78rem + 0.15vw, 0.9375rem);
+  line-height: 1.9;
 }
 
 .info {
   border-top: 1px solid #ffffff;
   border-bottom: 1px solid #ffffff;
-  margin: 50px 0;
-  padding-top: 35px;
-  padding-bottom: 35px;
+  margin: 28px 0 0;
+  padding-top: 22px;
+  padding-bottom: 22px;
 }
 
 .tel {
-  font-size: clamp(1.1rem, 0.9rem + 0.4vw, 1.1rem);
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.info .tel + p {
+  font-size: 0.75rem;
+  margin-top: 4px;
 }
 
 .copyright {
+  margin-top: auto;
   font-size: 10px;
   color: #b4a566;
   padding-bottom: 10px;
@@ -535,16 +559,9 @@ footer {
   height: 560px;
 }
 
-.swiper-slide:nth-child(3n + 1) {
-  background-color: #ff004c;
-}
-
-.swiper-slide:nth-child(3n + 2) {
-  background-color: #fcd500;
-}
-
-.swiper-slide:nth-child(3n + 3) {
-  background-color: #53c638;
+/* 仮画像の頃のスライド背景色（赤・黄・緑）は、写真の下からのぞいてしまうので削除し、背景と同じ色に */
+.swiper-slide {
+  background-color: #333333;
 }
 
 .swiper-pagination-bullet {
@@ -657,6 +674,362 @@ nav {
   transform: rotate(45deg);
 }
 
+/*----------------------------------セクション共通の上下余白-----------*/
+/* 各セクションの上下の余白を --sec-pad でそろえる（PC 80px / SP 60px）。
+   見出しの上・最後の要素の下の余白はここで管理するので、個別の margin は0にしている */
+:root {
+  --sec-pad: 80px;
+}
+
+#ourservice,
+#identity,
+#works,
+#client,
+#overview,
+#recruit,
+#contact {
+  padding-block: var(--sec-pad);
+}
+
+.en_ttl {
+  margin-top: 0;
+}
+
+/* 背景画像のあるセクション（会社理念・会社概要）は、前後のセクションとの間にも同じ余白を空け、
+   画像はセクションの大きさにぴったり合わせる */
+#identity,
+#overview {
+  margin-block: var(--sec-pad);
+}
+
+/* フッター（背景画像あり）も同じ考え方で、お問い合わせとの間を空ける */
+footer {
+  margin-top: var(--sec-pad);
+}
+
+#identity img {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+/* 各セクションの最後の要素の下の余白をなくす */
+#identity .text,
+#overview table,
+.btn_wrap {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --sec-pad: 60px;
+  }
+}
+
+/* 文字が載る写真（メインビジュアル・会社理念・会社概要・フッター）には
+   半透明の黒を重ねて、文字を読みやすくする。濃さは --photo-overlay で調整 */
+:root {
+  --photo-overlay: rgba(0, 0, 0, 0.55); /* メインビジュアル */
+  --photo-overlay-strong: rgba(0, 0, 0, 0.7); /* 会社理念・会社概要・フッター（写真が明るいため濃いめ） */
+}
+
+.swiper-slide::after,
+.overview_img::after,
+.footer_img::after,
+#identity::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--photo-overlay);
+  pointer-events: none;
+}
+
+.overview_img::after,
+.footer_img::after,
+#identity::before {
+  background-color: var(--photo-overlay-strong);
+}
+
+/* 施工実績：最後の注意書きの前を1行空ける */
+.works_note {
+  margin-top: 1.6em;
+}
+
+.swiper-slide {
+  position: relative;
+}
+
+/*----------------------------------メインビジュアルのキャッチコピー演出-----------*/
+/* 1文字ずつ、ぼかし＋下からふわっと出現（ページを開いたときに1回だけ） */
+.section_ttl .char {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(0.4em);
+  animation: char-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(0.3s + var(--i) * 0.06s);
+}
+
+.section_ttl .char.space {
+  width: 0.3em;
+}
+
+/* 下の一文（現場に寄り添い、誠実に。）は、文字が出そろったあとにフェードイン */
+.section_ttl a.is-split::after {
+  opacity: 0;
+  animation: sub-in 1.2s ease forwards;
+  animation-delay: calc(0.3s + var(--chars) * 0.06s + 0.4s);
+}
+
+@keyframes char-in {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes sub-in {
+  to {
+    opacity: 1;
+  }
+}
+
+/* 動きを減らす設定の端末では、アニメーションなしで表示 */
+@media (prefers-reduced-motion: reduce) {
+  .section_ttl .char,
+  .section_ttl a.is-split::after {
+    animation: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
+/*----------------------------------画像サイズ（最初の仮画像のサイズに統一）-----------*/
+/* メインビジュアル 1000×560：スライドの高さ560pxいっぱいにトリミング（SPは画面の高さ）
+   ※ Swiperのcss（後から読み込まれる）の .swiper-slide { height: 100% } に負けないよう .top を付けて指定 */
+.top .swiper-slide {
+  height: 560px;
+}
+
+@media screen and (max-width: 768px) {
+  /* SPは画面の高さの70%（全画面だと長すぎるため） */
+  .top .swiper-slide {
+    height: 70vh;
+    height: 70svh;
+  }
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 施工実績・取引先 500×295 */
+.work_box img,
+.client_box img {
+  aspect-ratio: 500 / 295;
+  height: auto;
+  object-fit: cover;
+}
+
+/* 会社理念 1000×519・会社概要 1000×1275：セクション自体をこの比率にして、
+   中身は上下中央に。中身が多くて収まらない幅（SPなど）では自動で縦に伸びる */
+#identity {
+  aspect-ratio: 1000 / 519;
+}
+
+#overview {
+  aspect-ratio: 1000 / 1275;
+}
+
+#identity,
+#overview {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* フッター 1000×600（375px以下は従来どおり高さ500px） */
+.footer_img img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* 会社理念は写真が z-index:-1 なので、写真(-2) < 黒(-1) < 文字 の順に重ねる */
+#identity img {
+  z-index: -2;
+}
+
+#identity::before {
+  z-index: -1;
+}
+
+/* 施工実績・取引先の写真は横幅500pxにそろえ、テキストとの間を空ける */
+.work_box,
+.client_box {
+  gap: 40px;
+}
+
+.work_box > div {
+  width: 500px;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+
+.work_box img,
+.client_box img {
+  display: block;
+  width: 500px;
+  max-width: 100%;
+}
+
+/*----------------------------------事業内容（テキストデザイン）-----------*/
+/* 会社理念（写真＋白文字）と被らないよう、オリーブ色のボックスでまとめる */
+.service_list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 20px 40px;
+  background-color: #4b4a3e;
+  box-sizing: border-box;
+  overflow: hidden; /* ふわっと出現中の項目がボックスからはみ出さないように */
+}
+
+
+.service_item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  padding: 44px 0;
+}
+
+/* 区切り線：左から伸びるように表示（.inview に .active が付いたら伸びる） */
+.service_item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.7);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.2s ease 0.4s;
+}
+
+.service_item.active::before {
+  transform: scaleX(1);
+}
+
+.service_item:first-child::before {
+  display: none;
+}
+
+/* 番号＋英語名 */
+.service_head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.service_num,
+.service_en {
+  font-family: "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho",
+    serif;
+  font-weight: normal;
+}
+
+.service_num {
+  font-size: clamp(3rem, 2.4rem + 2.4vw, 4.5rem);
+  line-height: 1;
+  color: #b4a666;
+  letter-spacing: -0.02em;
+}
+
+.service_en {
+  font-size: clamp(1.0625rem, 0.97rem + 0.35vw, 1.25rem);
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+/* PCの斜線 */
+.service_slash {
+  flex-shrink: 0;
+  width: 50px;
+  height: 100px;
+  background: linear-gradient(
+    to bottom right,
+    transparent calc(50% - 0.6px),
+    rgba(255, 255, 255, 0.85) 50%,
+    transparent calc(50% + 0.6px)
+  );
+}
+
+/* 日本語見出し＋説明文 */
+.service_body {
+  flex: 1;
+  text-align: left;
+}
+
+.service_ttl {
+  margin: 0 0 12px;
+  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1.0625rem);
+  font-weight: 600;
+  color: #b4a666;
+  letter-spacing: 0.05em;
+}
+
+.service_sub {
+  display: inline-block;
+  margin-left: 0.8em;
+}
+
+.service_text {
+  margin: 0;
+  font-size: clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem);
+  line-height: 2;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .service_list {
+    padding: 10px 24px;
+  }
+
+  .service_item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 36px 0;
+  }
+
+  .service_head {
+    width: auto;
+    gap: 14px;
+  }
+
+  /* SPでは英語名を1行に・斜線なし */
+  .service_br,
+  .service_slash {
+    display: none;
+  }
+
+  .service_ttl {
+    margin-bottom: 8px;
+  }
+}
+
 /*----------------------------------ここからPCモニターの記述-----------*/
 @media screen and (min-width: 768px) {
   /*ロゴの大きさを調整*/
@@ -718,17 +1091,19 @@ nav {
     padding: 10px;
   }
 
-  /* ファーストビューを画面の高さぴったりにする（svhはアドレスバー分を除いた高さ） */
+  /* ファーストビューは画面の高さの70%（svhはアドレスバー分を除いた高さ） */
   .swiper-slide,
   .swiper-slide img {
-    height: 100vh;
-    height: 100svh;
+    height: 70vh;
+    height: 70svh;
     object-fit: cover;
     object-position: center;
   }
 
+  /* キャッチコピーをメインビジュアル（高さ70svh）の真ん中に */
   .section_ttl {
-    top: 50%;
+    top: 35vh;
+    top: 35svh;
   }
 
   .work_box,
@@ -742,17 +1117,10 @@ nav {
     order: 1;
   }
 
-  .overview_img {
-    margin-block: -150px;
-  }
 }
 @media screen and (max-width: 375px) {
   /* 375px以下に適用されるCSS（スマホ用） */
 
-  #identity img {
-    margin-block: -200px;
-    min-width: 375px;
-  }
 
   .box1 {
     width: calc((100% - 10%) / 2);
@@ -764,9 +1132,6 @@ nav {
     margin: 0 auto;
   }
 
-  .overview_img {
-    margin-block: -110px;
-  }
 
   .logo {
     width: 127px;
@@ -794,6 +1159,7 @@ nav {
   }
   .footer_box {
     padding-top: 80px;
+    min-height: 416px;
   }
 
   .footer_img img {
@@ -801,7 +1167,7 @@ nav {
   }
 
   .menu_box {
-    margin-top: 45px;
+    margin-top: 32px;
   }
 
   .imagebox {
@@ -829,4 +1195,21 @@ nav {
 .inview.fadeup.active {
   opacity: 1;
   transform: translateY(0px);
+}
+
+/*----------------------------------SP：お問い合わせフォームの幅を他のテキスト（80%）にそろえる-----------*/
+@media screen and (max-width: 768px) {
+  .form_box {
+    width: 80%;
+  }
+
+  .form_title,
+  .form_contents {
+    width: 100%;
+  }
+
+  textarea.form_input {
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
