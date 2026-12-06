@@ -413,10 +413,14 @@ div.contactpage main div.contact_text h2 {
   text-align: center;
   transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
   width: 100%;
-  &:hover {
-    background-color: #008cd6;
-    color: #ffffff;
-  }
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+}
+
+.btn_primary:hover {
+  background-color: #008cd6;
+  color: #ffffff;
 }
 
 .form_list {
@@ -435,16 +439,23 @@ div.contactpage main div.contact_text h2 {
     }*/
 }
 
+/* 入力欄（textareaも含む）。iPhoneの古いSafariはCSSの入れ子（&）を読めないため、入れ子を使わずに書いている */
 .form_input[type="text"],
-.form_input[type="email"] {
+.form_input[type="email"],
+textarea.form_input {
   background-color: #fafafa;
   border: 1px solid #ccc;
+  border-radius: 0;
   padding: 14px;
   width: 100%;
-  &::placeholder {
-    color: #aaa;
-  }
+  max-width: 100%;
   box-sizing: border-box;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form_input::placeholder {
+  color: #aaa;
 }
 .form_input[type="checkbox"] {
   margin-right: 4px;
