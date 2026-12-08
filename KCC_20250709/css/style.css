@@ -59,6 +59,13 @@ header {
   margin: 0;
 }
 
+/* ロゴを行の高さの影響を受けないブロックにして、ヘッダーの高さ（70px）の上下中央にそろえる。
+   （以前は h1 の大きい文字サイズの行の中に画像が下寄せで入っていたため、少し下に見えていた） */
+.logo a,
+.logo img {
+  display: block;
+}
+
 .top {
   width: 100vw;
   margin: 0 calc(50% - 50vw);
@@ -124,7 +131,20 @@ footer .logo {
   white-space: nowrap;
 }
 
+/* 英字（Invisible Work. Visible Impact.）だけ少し太く（800）。
+   Mac/iPhoneはヒラギノ角ゴ（Hiragino Sans）のW8、Windowsなどヒラギノが無い環境は
+   Google Fontsの Noto Sans JP 800（英字の文字だけ読み込み）で表示する */
+.section_ttl a {
+  font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+  font-weight: 800;
+}
+
 h2 a::after {
+  /* 日本語の一文は元の書体・太さのまま */
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+    "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", Meiryo,
+    sans-serif;
+  font-weight: bold;
   content: "現場に寄り添い、誠実に。";
   font-size: clamp(1rem, 0.9rem + 0.4vw, 1.125rem);
   color: #ffffff;
@@ -520,6 +540,14 @@ footer {
   object-position: center top;
 }
 
+/* PCは写真が横長に広がり上下が切れるため、上合わせだと配管の奥（中心）が下に寄ってしまう。
+   PCだけ上下も中央合わせにして、配管が真ん中に来るようにする（SPは今のままでOK） */
+@media screen and (min-width: 769px) {
+  .footer_img img {
+    object-position: center center;
+  }
+}
+
 .footer_box {
   margin: 0 auto;
   width: 256px;
@@ -629,7 +657,7 @@ nav {
 
 .menu ul li a {
   display: flex;
-  font-weight: 200;
+  font-weight: normal; /* フッターのメニューと同じ太さ（以前は200で細め） */
   border-bottom: 0.5px solid #ccc;
   text-decoration: none;
   flex-direction: column;
@@ -784,9 +812,33 @@ footer {
   background-color: var(--photo-overlay-strong);
 }
 
+/* 求人情報：ブロックの幅を狭めて中央に寄せる（テキストは左寄せのまま）。SPは今までどおり80% */
+@media screen and (min-width: 769px) {
+  /* 求人情報の幅を「募集要項」の表の幅に合わせる（PCのみ）。
+     ブロック全体は中身の幅（fit-content）にして、
+     長い文章（待遇・福利厚生、よくある質問、応募方法）は幅0＋min-width:100% にすることで
+     幅の計算に入らないようにし、募集要項の幅で折り返させる */
+  #recruit {
+    width: fit-content;
+    max-width: 80%;
+  }
+
+  #recruit > p.recruit_text,
+  #recruit > .faq {
+    width: 0;
+    min-width: 100%;
+  }
+}
+
 /* 施工実績：最後の注意書きの前を1行空ける */
 .works_note {
   margin-top: 1.6em;
+}
+
+/* 主要取引先：「五十音順・敬称略」は1行空けて、リストの中で右寄せ */
+.client_note {
+  margin-top: 1.6em;
+  text-align: right;
 }
 
 .swiper-slide {
@@ -971,7 +1023,7 @@ footer {
   align-items: center;
   gap: 16px;
   flex-shrink: 0;
-  width: 220px;
+  width: clamp(240px, 28vw, 290px); /* 英語名がいちばん長い行（Construction Management）に合わせた幅 */
 }
 
 .service_num,
@@ -982,7 +1034,7 @@ footer {
 }
 
 .service_num {
-  font-size: clamp(3rem, 2.4rem + 2.4vw, 4.5rem);
+  font-size: clamp(2.5rem, 2rem + 2vw, 3.5rem); /* 少し小さく（以前は48〜72px） */
   line-height: 1;
   color: #b4a666;
   letter-spacing: -0.02em;
@@ -994,17 +1046,14 @@ footer {
   color: #ffffff;
 }
 
-/* PCの斜線 */
+/* PCの区切り線：縦棒（以前は斜線） */
 .service_slash {
   flex-shrink: 0;
-  width: 50px;
-  height: 100px;
-  background: linear-gradient(
-    to bottom right,
-    transparent calc(50% - 0.6px),
-    rgba(255, 255, 255, 0.85) 50%,
-    transparent calc(50% + 0.6px)
-  );
+  align-self: center;
+  width: 1px;
+  height: 80px;
+  margin-inline: 0 20px; /* 縦棒は左の見出し寄りに */
+  background-color: rgba(255, 255, 255, 0.7);
 }
 
 /* 日本語見出し＋説明文 */
