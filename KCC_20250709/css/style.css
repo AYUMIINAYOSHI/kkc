@@ -830,8 +830,13 @@ footer {
   }
 }
 
+/* 施工実績：項目ごとに少し間を空ける */
+.work_box li + li {
+  margin-top: 0.8em;
+}
+
 /* 施工実績：最後の注意書きの前を1行空ける */
-.works_note {
+.work_box .works_note {
   margin-top: 1.6em;
 }
 
