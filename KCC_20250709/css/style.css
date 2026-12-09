@@ -840,6 +840,12 @@ footer {
   margin-top: 1.6em;
 }
 
+/* 施工実績：「敬称略」はリストの中で右寄せ（注意書きのすぐ下） */
+.work_box .works_honorific {
+  margin-top: 0.4em;
+  text-align: right;
+}
+
 /* 主要取引先：「五十音順・敬称略」は1行空けて、リストの中で右寄せ */
 .client_note {
   margin-top: 1.6em;
