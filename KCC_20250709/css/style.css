@@ -337,9 +337,6 @@ h2 a::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* 横長の写真（富士山と街並み）を縦長のセクションに合わせるので、
-     富士山とビル群が入るよう右寄りでトリミング */
-  object-position: 75% center;
 }
 
 .overview_box {
