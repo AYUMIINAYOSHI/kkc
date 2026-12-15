@@ -840,7 +840,7 @@ footer {
   margin-top: 1.6em;
 }
 
-/* 施工実績：「敬称略」はリストの中で右寄せ（すぐ上の注意書き「〜含みます。」の行末にそろう） */
+/* 施工実績：「敬称略」はリストの中で右寄せ（すぐ上の注意書き「〜含まれます。」の行末にそろう） */
 .work_box .works_honorific {
   margin-top: 0.4em;
   text-align: right;
