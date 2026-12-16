@@ -462,6 +462,7 @@ div.contactpage main div.contact_text h2 {
 /* 入力欄（textareaも含む）。iPhoneの古いSafariはCSSの入れ子（&）を読めないため、入れ子を使わずに書いている */
 .form_input[type="text"],
 .form_input[type="email"],
+.form_input[type="tel"],
 textarea.form_input {
   background-color: #fafafa;
   border: 1px solid #ccc;

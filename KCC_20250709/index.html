@@ -475,12 +475,10 @@
 
       <div class="form_box inview fadeup">
         <form
-          action="https://docs.google.com/forms/u/0/d/e/1FAIpQLScyTrkuVbfpHcXnfQQ4j9F0XpOAcpcUAm854wd7M-pR16sMZg/formResponse"
+          action="https://ssgform.com/s/bq6FwemhuA3F"
           id="form"
           class="form"
           method="post"
-          target="hidden_iframe"
-          onsubmit="submitted=true;"
         >
           <dl class="form_wrap">
             <div class="form_list">
@@ -491,7 +489,7 @@
                     class="form_input"
                     type="text"
                     value=""
-                    name="entry.1014249614"
+                    name="お名前（企業名）"
                     placeholder="山田　太郎（ABC株式会社）"
                     required="required"
                   />
@@ -506,7 +504,7 @@
                     class="form_input"
                     type="text"
                     value=""
-                    name="entry.1023398378"
+                    name="お問い合わせ項目"
                     placeholder="お見積もり・求人・ご質問・その他等"
                     required="required"
                   />
@@ -521,7 +519,7 @@
                     class="form_input"
                     type="email"
                     value=""
-                    name="entry.1574597235"
+                    name="メールアドレス"
                     placeholder="abc@example.com"
                     required="required"
                   />
@@ -534,9 +532,9 @@
                 <label>
                   <input
                     class="form_input"
-                    type="text"
+                    type="tel"
                     value=""
-                    name="entry.1493565530"
+                    name="電話番号"
                     placeholder="03-1234-5678"
                     required="required"
                   />
@@ -549,9 +547,7 @@
                 <label>
                   <textarea
                     class="form_input"
-                    type="text"
-                    value=""
-                    name="entry.1565726237"
+                    name="お問い合わせ内容"
                     placeholder="お問い合わせ内容をご記入ください"
                     required="required"
                   ></textarea>
@@ -569,14 +565,6 @@
             </button>
           </div>
         </form>
-
-        <form
-          action="https://docs.google.com/forms/u/0/d/e/1FAIpQLScyTrkuVbfpHcXnfQQ4j9F0XpOAcpcUAm854wd7M-pR16sMZg/formResponse"
-          method="POST"
-          target="hidden_iframe"
-          onsubmit="submitted=true;"
-          class="c-form"
-        ></form>
       </div>
     </section>
 
@@ -684,10 +672,6 @@
       });
     </script>
 
-    <script type="text/javascript">
-      var submitted = false;
-    </script>
-
     <script>
       jQuery(function ($) {
         $(window).on("load scroll", function () {
@@ -706,12 +690,5 @@
         });
       });
     </script>
-
-    <iframe
-      name="hidden_iframe"
-      id="hidden_iframe"
-      style="display: none"
-      onload="if(submitted){window.location='thanks.html';}"
-    ></iframe>
   </body>
 </html>
